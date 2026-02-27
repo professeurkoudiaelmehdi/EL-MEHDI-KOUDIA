@@ -1,0 +1,5 @@
+{
+  "name": "Simulateur de Pile Voltaïque (Cu-Ag)",
+  "description": "Une simulation interactive et microscopique d'une pile électrochimique Cuivre-Argent avec animation des ions et des électrons.",
+  "requestFramePermissions": []
+}
